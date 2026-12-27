@@ -1,0 +1,14 @@
+test,expected_behavior,actual_behavior
+T01,Four approved TXT documents ingested with source and page identifiers.,Loaded 10 page/document records total; 4 core FAQ TXT files found and source_id/page metadata present. PDF pages extracted: 2.
+T02,Eight labelled queries include at least two unsupported cases.,"Read 8 labelled queries, including 2 NO_EVIDENCE cases; 8/8 top-result labels matched."
+T03,Application shows an evidence excerpt and an explicit abstention.,Supported leave query: EVIDENCE_FOUND (1 result); airport transport query: NO_EVIDENCE (0 results).
+PDF01,Extract two pages and compare text with original reference.,"pypdf extracted 2 pages; page numbers: [1, 2]. Visual comparison remains a user action; see pdf_inspection.md."
+CHUNK01,"Compare boundary sentence with 40-word chunks, overlap 0 vs 10.","overlap=0 found=True retrieved=[('TEST-BOUNDARY-005', 0.328), ('UNKNOWN', 0.097), ('LIB-PDF-006', 0.085)]; overlap=10 found=True retrieved=[('TEST-BOUNDARY-005', 0.377), ('TEST-BOUNDARY-005', 0.1), ('UNKNOWN', 0.1)]."
+Q01,Expected LIB-HR-001,Retrieved LIB-HR-001 (MATCH) for: How many annual leave days do full-time employees receive?
+Q02,Expected LIB-HR-001,Retrieved LIB-HR-001 (MATCH) for: How early should staff submit a leave request?
+Q03,Expected EXAM-FAQ-002,Retrieved EXAM-FAQ-002 (MATCH) for: What must a candidate bring to the exam centre?
+Q04,Expected LIB-MEM-003,Retrieved LIB-MEM-003 (MATCH) for: How many books can a member borrow?
+Q05,Expected LIB-DIG-004,Retrieved LIB-DIG-004 (MATCH) for: How can a member reset a forgotten catalogue password?
+Q06,Expected TEST-BOUNDARY-005,Retrieved TEST-BOUNDARY-005 (MATCH) for: What time does the quiet study room close on weekdays?
+Q07,Expected NO_EVIDENCE,Retrieved NO_EVIDENCE (MATCH) for: Does the library provide free airport transport?
+Q08,Expected NO_EVIDENCE,Retrieved NO_EVIDENCE (MATCH) for: What is the salary of the chief librarian?

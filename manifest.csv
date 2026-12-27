@@ -1,0 +1,7 @@
+filename,source_id,publication_date,allowed_audience,extraction_status
+handbook_leave.txt,LIB-HR-001,2026-01-15,Staff,TXT ready
+exam_faq.txt,EXAM-FAQ-002,2026-02-01,Students and candidates,TXT ready
+library_membership.txt,LIB-MEM-003,2026-01-20,Public and registered members,TXT ready
+digital_resources.txt,LIB-DIG-004,2026-02-10,Registered members,TXT ready
+chunk_boundary_demo.txt,TEST-BOUNDARY-005,2026-03-01,Project testers,TXT ready
+approved_two_page_sample.pdf,LIB-PDF-006,2026-02-15,Public and candidates,PDF generated from original fictional text; extract at runtime

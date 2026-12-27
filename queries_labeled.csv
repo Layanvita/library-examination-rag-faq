@@ -1,0 +1,9 @@
+question,expected_source_id,expected_answerable
+How many annual leave days do full-time employees receive?,LIB-HR-001,yes
+How early should staff submit a leave request?,LIB-HR-001,yes
+What must a candidate bring to the exam centre?,EXAM-FAQ-002,yes
+How many books can a member borrow?,LIB-MEM-003,yes
+How can a member reset a forgotten catalogue password?,LIB-DIG-004,yes
+What time does the quiet study room close on weekdays?,TEST-BOUNDARY-005,yes
+Does the library provide free airport transport?,NO_EVIDENCE,no
+What is the salary of the chief librarian?,NO_EVIDENCE,no
